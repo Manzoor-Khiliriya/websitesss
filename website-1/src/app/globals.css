@@ -1,0 +1,87 @@
+
+@import "tailwindcss";
+
+:root {
+  --primary: #F36B32;
+  --dark: #1B1B1B;
+  --background: #F8F7F4;
+  --muted: #77736E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+.container-main {
+  width: min(1320px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.text-orange {
+  color: var(--primary);
+}
+
+.bg-orange {
+  background-color: var(--primary);
+}
+
+.section-padding {
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+@media (max-width: 768px) {
+  .container-main {
+    width: calc(100% - 36px);
+  }
+
+  .section-padding {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+}
+
+
+.form-input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #dedbd5;
+  background: transparent;
+  padding: 16px 0;
+  outline: none;
+  font-size: 14px;
+  color: #1b1b1b;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #f36b32;
+}
+
+.form-input::placeholder {
+  color: #99938c;
+}

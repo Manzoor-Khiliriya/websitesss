@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --orange: #e94f24;
+  --orange-dark: #cf421c;
+  --ink: #242321;
+  --muted: #6f6b65;
+  --paper: #f7f5f0;
+  --line: #e6e1d8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+}
+a { text-decoration: none; }
+button { cursor: pointer; }
+::selection { background: var(--orange); color: white; }
+.container-main { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.eyebrow { color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.page-section { padding-block: 68px; }
+.card-shadow { box-shadow: 0 2px 8px rgba(35, 29, 20, .08); }
+.form-control {
+  width: 100%; border: 1px solid #ded9d0; border-radius: 8px;
+  background: #fff; padding: 13px 14px; color: var(--ink); font-size: 14px;
+  outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.form-control:focus { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(233,79,36,.10); }
+@media (max-width: 640px) {
+  .container-main { width: calc(100% - 32px); }
+  .page-section { padding-block: 48px; }
+}
